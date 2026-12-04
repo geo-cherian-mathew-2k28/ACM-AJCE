@@ -90,12 +90,6 @@
       "githubUrl": "https://github.com/anannyarn"
     },
     {
-      "fullName": "Nandana Vinod",
-      "position": "Women's Chapter Content Writer",
-      "imageUrl": "/board/Nandana Vinod - Content Writer - Women_s Chapter.jpg",
-      "isW": true
-    },
-    {
       "fullName": "Mariam Skaria",
       "position": "Women's Chapter Design Lead",
       "imageUrl": "/board/Mariam Skaria- Design Lead.png",
@@ -187,19 +181,6 @@
       "linkedinUrl": "https://www.linkedin.com/in/parvathy-a-nair-6086aa309?utm_source=share_via&utm_content=profile&utm_medium=member_android",
       "isW": false,
       "githubUrl": "https://github.com/ParvathyANair"
-    },
-    {
-      "fullName": "Ansha Maria Antony",
-      "position": "Design Team",
-      "imageUrl": "/board/Ansha M﻿aria Antony- Design team.jpg",
-      "linkedinUrl": "https://www.linkedin.com/in/ansha-maria-antony-a1a922326?utm_source=share_via&utm_content=profile&utm_medium=member_android",
-      "isW": false
-    },
-    {
-      "fullName": "Nancy Sunil",
-      "position": "Content Writer",
-      "imageUrl": "/board/Nancy Sunil - ACM Content Writer .jpg",
-      "isW": false
     }
   ]
 }
