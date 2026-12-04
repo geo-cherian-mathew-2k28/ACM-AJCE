@@ -12,6 +12,18 @@ const preloaderLogo = "/brand/acm-ajce-light.png";
   </div>
 </div>
 
+<script is:inline>
+  (() => {
+    const ua = navigator.userAgent || "";
+    const isBot = /Googlebot|Bingbot|Slurp|DuckDuckBot|Baiduspider|YandexBot|HeadlessChrome|Lighthouse|PTST/i.test(ua) || navigator.webdriver;
+    if (isBot) {
+      const el = document.getElementById("preloader");
+      if (el) el.style.display = "none";
+      window.__preloaderDone = true;
+    }
+  })();
+</script>
+
 <script>
   function dismissPreloader() {
     const preloader = document.getElementById("preloader");

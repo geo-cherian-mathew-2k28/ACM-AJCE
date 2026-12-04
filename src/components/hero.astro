@@ -61,7 +61,7 @@
 
       .hero-line-1,
       .hero-line-2 {
-        opacity: 0;
+        opacity: 1;
       }
 
       .hero-section {
@@ -318,16 +318,16 @@
         wrapWords(line1);
         wrapWords(line2);
 
-        // Entrance animation centered
+        // Entrance animation centered (keep opacity visible for crawlers/no-delay LCP)
         gsap.fromTo(
           ".hero-line-1 span",
-          { opacity: 0, y: 30, filter: "blur(8px)" },
-          { opacity: 1, y: 0, filter: "blur(0px)", duration: 1, stagger: 0.12, ease: "power3.out" }
+          { y: 18 },
+          { opacity: 1, y: 0, duration: 0.8, stagger: 0.08, ease: "power3.out" }
         );
         gsap.fromTo(
           ".hero-line-2 span",
-          { opacity: 0, y: 40, filter: "blur(10px)" },
-          { opacity: 1, y: 0, filter: "blur(0px)", duration: 1.1, stagger: 0.1, delay: 0.3, ease: "power3.out" }
+          { y: 24 },
+          { opacity: 1, y: 0, duration: 0.9, stagger: 0.08, delay: 0.15, ease: "power3.out" }
         );
 
         gsap.set([line1, line2], { opacity: 1 });
